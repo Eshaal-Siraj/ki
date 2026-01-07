@@ -1,0 +1,228 @@
+@media (min-width: 300px) and (max-width: 399px) {
+
+header{
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px;
+}
+
+header img{
+    width: 120px;
+}
+
+nav ul{
+    flex-direction: column;
+    gap: 12px;
+    padding: 0;
+}
+
+.nav-btn{
+    width: 120px;
+    font-size: 14px;
+}
+
+.section-1{
+    height: auto;
+    padding: 50px 15px;
+    font-size: 18px;
+}
+
+.text-1 p{
+    font-size: 16px;
+}
+
+.img{
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 25px;
+    align-items: center;
+}
+.card-1{
+    display: flex;
+    flex-direction: column;
+
+}
+.section-3{
+    display: flex;
+    flex-direction: column;
+}
+.sec-4 img{
+    width: 150px;
+}
+.absolute-text{
+    font-size: 14px;
+    padding-bottom: 20px;
+}
+.section-6{
+display: flex;
+flex-direction:column ;
+}
+.small-image{
+    display: flex;
+    flex-direction: column;
+}
+  input, select ,textarea{
+    display: flex;
+    flex-direction: column;
+  }
+    .form-sec{
+    width: 150px;
+  }
+footer{
+    font-size: 9px;
+    padding: 20px;
+}
+}
+@media (min-width: 400px) and (max-width: 576px) {
+
+header{
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+}
+
+header img{
+    width: 140px;
+}
+
+nav ul{
+    flex-direction: column;
+    gap: 15px;
+}
+
+.section-1{
+    height: auto;
+    padding: 60px 20px;
+    font-size: 22px;
+}
+
+.text-1 p{
+    font-size: 18px;
+}
+
+.img{
+    flex-direction: column;
+    gap: 15px;
+    align-items: center;
+}
+.card-1{
+    display: flex;
+    flex-direction: column;
+
+}
+.section-3{
+    display: flex;
+    flex-direction: column;
+}
+.section-3{
+    display: flex;
+    flex-direction: column;
+}
+.sec-4 img{
+    width: 170px;
+}
+.absolute-text{
+    font-size: 10px;
+    right: 100px;
+    /* padding-right: 30px; */
+}
+.section-6{
+display: flex;
+flex-direction:column ;
+}
+
+.small-image{
+    display: flex;
+    flex-direction: column;
+}
+  input, select ,textarea{
+    display: flex;
+    flex-direction: column;
+  }
+  .form-sec{
+    width: 200px;
+  }
+}
+@media (min-width: 577px) and (max-width: 768px) {
+
+header{
+    padding: 15px;
+}
+
+nav ul{
+    gap: 20px;
+}
+
+.section-1{
+    height: 500px;
+    font-size: 26px;
+}
+
+.text-1 p{
+    font-size: 20px;
+}
+
+.img{
+    justify-content: center;
+    gap: 25px;
+}
+.card-1{
+    display: flex;
+    flex-direction: column;
+}
+.section-3{
+    display: flex;
+    flex-direction: column;
+}
+.sec-4 img{
+    width: 250px;
+}
+.absolute-text{
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+.section-6{
+display: flex;
+flex-direction:column ;
+}
+
+
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+header{
+    padding: 20px;
+}
+
+nav ul{
+    gap: 30px;
+}
+
+.section-1{
+    height: 600px;
+    font-size: 30px;
+}
+.section-3 img{
+width: 300px;
+
+}
+.sec-4 img{
+    width: 270px;
+}
+.absolute-text{
+    font-size: 18px;
+    padding-bottom: 20px;
+}
+
+}
+@media (min-width: 1025px) {
+
+header{
+    padding: 30px 60px;
+}
+
+.section-1{
+    height: 700px;
+}
+}
+
